@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tic Tac Toe Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1>Tic Tac Toe</h1>
+        <p class="subtitle">Play and have fun!</p>
+
+        <div class="mode-selection">
+
+            <button id="twoPlayerBtn" class="active">
+                Two Players
+            </button>
+
+            <button id="computerBtn">
+                Vs Computer
+            </button>
+
+        </div>
+
+        <h2 id="status">Player X's Turn</h2>
+
+        <div class="game-board">
+
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+
+        </div>
+
+        <div class="scoreboard">
+
+            <div class="score">
+                <h3>Player X</h3>
+                <p id="scoreX">0</p>
+            </div>
+
+            <div class="score">
+                <h3>Draws</h3>
+                <p id="drawScore">0</p>
+            </div>
+
+            <div class="score">
+                <h3>Player O</h3>
+                <p id="scoreO">0</p>
+            </div>
+
+        </div>
+
+        <button id="restartBtn" class="restart-btn">
+            Restart Game
+        </button>
+
+        <button id="resetScoreBtn" class="reset-score-btn">
+            Reset Score
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+    
